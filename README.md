@@ -1,48 +1,58 @@
-# 🚀 Projecte Symfony: [Nom del Projecte]
+# Portafolis de Fatima Zohra El Aouchi
 
-Aquest projecte forma part del mòdul de **Desenvolupament Web en Entorn Servidor (DAW)**. És una aplicació web que permet [explicar breument la lògica: gestió d'usuaris, botiga, blog, etc.].
+Benvinguts al meu portafolis web! Aquest projecte mostra els meus coneixements, habilitats i projectes com a estudiant de **Desenvolupament d'Aplicacions Web (DAW)**.
 
-## 📖 Documentació Completa
-Pots consultar els detalls tècnics, diagrames de base de dades i guies d'usuari a la nostra pàgina de documentació:
-👉 **[Enllaç a la teva GitHub Page]** (Ex: https://usuari.github.io/projecte/)
+## 📝 Descripció
 
-## 🛠️ Stack Tècnic
-- **Framework:** Symfony 7.x
-- **Llenguatge:** PHP 8.2+
-- **ORM:** Doctrine
-- **Base de dades:** MariaDB / MySQL
-- **Motor de plantilles:** Twig
+Aquest portafolis és una pàgina web responsive desenvolupada amb **HTML, CSS i JavaScript**. Té com a objectiu presentar:
 
-## 🔧 Instal·lació i Posada en Marxa
+- La meva trajectòria i perfil com a desenvolupadora web.
+- Les meves habilitats tècniques i eines que domino.
+- Els projectes que he realitzat fins ara.
+- Informació de contacte per col·laboracions o pràctiques.
 
-1. **Clonar el repositori:**
-   ```bash
-   git clone [https://github.com/el-teu-usuari/el-teu-projecte.git](https://github.com/el-teu-usuari/el-teu-projecte.git)
-   cd el-teu-projecte
-   ```
+El disseny és net, modern i centrat en l'experiència de l'usuari.
 
-2. **Instal·lar les dependències de Composer:**
-   ```bash
-   composer install
-   ```
+## ⚡ Tecnologies i Habilitats
 
-3. **Configurar l'entorn:**
-   Copia el fitxer `.env` a `.env.local` i configura la teva cadena de connexió a la base de dades:
-   ```text
-   DATABASE_URL="mysql://usuari:password@127.0.0.1:3306/nom_bd?serverVersion=8.0"
-   ```
+- **HTML & CSS:** Maquetació semàntica i dissenys responsius  
+- **JavaScript:** DOM, events i lògica del navegador  
+- **PHP & MySQL:** Desenvolupament backend i gestió de bases de dades  
+- **Disseny UI:** Figma i principis de disseny visual  
+- **Git & GitHub:** Control de versions i treball en repositoris  
+- **Responsive Design:** Adaptació a mòbil, tauleta i escriptori  
+- **Docker:** Contenidors i desplegament d'entorns  
+- **AWS:** Serveis al núvol (EC2, S3)
 
-4. **Crear la base de dades i executar migracions:**
-   ```bash
-   php bin/console doctrine:database:create
-   php bin/console doctrine:migrations:migrate
-   ```
+## 📂 Estructura del Projecte
+    / PORTAFOLIS
+    │── index.html # Pàgina principal del portafolis
+    │── style.css # Full d'estils principal
+    │── foto.jpeg # Foto de presentació
+    │── /landing/JOYAZO/ # Projecte: Botiga Online
+    │── /previsio-temps/ # Projecte: App del Temps
+## 🚀 Projectes Destacats
 
-5. **Aixecar el servidor local:**
-   ```bash
-   symfony serve
-   ```
+1. **Botiga Online**  
+   - Tecnologies: HTML, CSS, PHP, MySQL  
+   - Funcionalitats: Catàleg, carret de la compra i gestió d'usuaris  
+   
+2. **App del Temps**  
+   - Tecnologies: JavaScript, Fetch API, CSS  
+   - Funcionalitats: Consulta meteorològica en temps real per qualsevol ciutat  
+   
+3. **Portafolis Personal**  
+   - Tecnologies: HTML i CSS  
+   - Funcionalitats: Disseny responsive de la meva pròpia pàgina web de presentació  
 
-## ✒️ Autor
-* **Nom:** [El teu nom]
-* **Grup:** 2n DAW - Institut Montilivi
+## 📬 Contacte
+
+- **Email:** [a2409817@institutmontilivi.cat](mailto:a2409817@institutmontilivi.cat)  
+- **Telèfon:** 612 263 022  
+- **GitHub:** [fatimaelaouchi06](https://github.com/fatimaelaouchi06/fatimaelaouchi.github.io)  
+
+Estic oberta a **pràctiques, col·laboracions i projectes** on pugui continuar aprenent i creixent com a desenvolupadora web.
+
+## 📄 Llicència
+
+Aquest projecte és **lliure per a ús personal i educatiu**.

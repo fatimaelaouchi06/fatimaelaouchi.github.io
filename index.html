@@ -1,11 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolis — Fatima</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <h1>soc la fatima</h1>
+  <nav>
+    <a href="#inici" class="nav-logo">PORTAFOLIS</a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre mi</a></li>
+      <li><a href="#habilitats">Habilitats</a></li>
+      <li><a href="#projectes">Projectes</a></li>
+      <li><a href="#contacte">Contacte</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="inici">
+    <span class="hero-tag">🎓 Desenvolupadora Web</span>
+    <h1>Hola, soc<br /><span>Fatima Zohra El Aouchi</span></h1>
+    <p>Estudiant de DAW. M'agrada crear interfícies netes i aprendre cada dia: HTML, CSS, JavaScript i molt més.</p>
+    <div class="hero-buttons">
+      <a href="#projectes" class="btn btn-primary">Veure projectes</a>
+      <a href="#contacte" class="btn btn-outline">Contacta'm</a>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2 class="section-title">Sobre mi</h2>
+    <div class="sobre-grid">
+     <div class="sobre-img">
+      <img src="foto.jpeg" alt="Foto de Fatima" />
+    </div>
+      <div class="sobre-text">
+        <p>Soc estudiant de segon curs del cicle formatiu de grau superior de Desenvolupament d'Aplicacions Web (DAW). Estic aprenent a crear aplicacions web des del disseny fins al backend.</p>
+        <p>M'interessa especialment el disseny d'interfícies i l'experiència d'usuari.</p>
+        <p>Busco pràctiques o col·laboracions on pugui seguir creixent com a desenvolupadora web.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilitats">
+    <h2 class="section-title">Habilitats</h2>
+    <div class="habilitats-grid">
+      <div class="habilitat-card">
+        <div class="habilitat-icon">🌐</div>
+        <h3>HTML & CSS</h3>
+        <p>Maquetació semàntica i dissenys responsius.</p>
+      </div>
+      <div class="habilitat-card">
+        <div class="habilitat-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>DOM, events i lògica bàsica del navegador.</p>
+      </div>
+      <div class="habilitat-card">
+        <div class="habilitat-icon">🐘</div>
+        <h3>PHP & MySQL</h3>
+        <p>Servidor web dinàmic i bases de dades relacionals.</p>
+      </div>
+      <div class="habilitat-card">
+        <div class="habilitat-icon">🎨</div>
+        <h3>Disseny UI</h3>
+        <p>Figma, prototips i principis de disseny visual.</p>
+      </div>
+      <div class="habilitat-card">
+        <div class="habilitat-icon">🗃️</div>
+        <h3>Git & GitHub</h3>
+        <p>Control de versions i treball en repositoris.</p>
+      </div>
+      <div class="habilitat-card">
+        <div class="habilitat-icon">📱</div>
+        <h3>Responsive Design</h3>
+        <p>Adaptació a mòbil, tauleta i escriptori.</p>
+      </div>
+      <div class="habilitat-card">
+        <div class="habilitat-icon">🐳</div>
+        <h3>Docker</h3>
+        <p>Contenidors, imatges i desplegament d'entorns.</p>
+      </div>
+      <div class="habilitat-card">
+        <div class="habilitat-icon">☁️</div>
+        <h3>AWS</h3>
+        <p>Serveis al núvol: EC2, S3 i desplegament bàsic.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projectes">
+    <h2 class="section-title">Projectes</h2>
+    <div class="projectes-grid">
+      <div class="projecte-card">
+        <a href="/landing/JOYAZO/index.html" target="_blank" style="text-decoration: none;">
+          <div class="projecte-img color1">🛒</div>
+          <div class="projecte-body">
+            <span class="projecte-tag">HTML · CSS · PHP</span>
+            <h3>Botiga Online</h3>
+            <p>Botiga amb catàleg de productes, carret de la compra i gestió d'usuaris.</p>
+            <div class="projecte-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+      </a>
+      </div>
+      <div class="projecte-card">
+        <a href="/previsio-temps/src/views/Ciutats.vue" target="_blank" style="text-decoration: none;">
+          <div class="projecte-img color2">🌦️</div>
+          <div class="projecte-body">
+            <span class="projecte-tag">JavaScript · API</span>
+            <h3>App del Temps</h3>
+            <p>Consulta una API meteorològica i mostra el temps en qualsevol ciutat.</p>
+            <div class="projecte-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Fetch API</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="projecte-card">
+        <div class="projecte-img color3">📝</div>
+        <div class="projecte-body">
+          <span class="projecte-tag">HTML · CSS</span>
+          <h3>Portafolis Personal</h3>
+          <p>Disseny i maquetació d'aquest portafolis responsive amb HTML i CSS purs.</p>
+          <div class="projecte-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Responsive</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacte">
+    <h2 class="section-title">Contacte</h2>
+    <div class="contacte-box">
+      <p>Estic oberta a col·laboracions, pràctiques o simplement parlar de tecnologia. Escriu-me!</p>
+      <a href="https://mail.google.com/mail/?view=cm&to=a2409817@institutmontilivi.cat" 
+        target="_blank" 
+        class="btn btn-primary">✉️ &nbsp;Envia'm un email</a>
+      <div class="contacte-links">
+        <a href="https://github.com/fatimaelaouchi06/fatimaelaouchi.github.io" target="_blank" class="contacte-link">🐙 GitHub</a>
+        <a href="tel:612263022" class="contacte-link">📱 612 263 022</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Fatima Zohra El Aouchi El Cadi · CFGS DAW 2n curs · 2026</p>
+  </footer>
+
 </body>
 </html>
